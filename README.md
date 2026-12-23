@@ -1,6 +1,6 @@
 # CRINO public site
 
-The public website for CRINO. Plain static files, no build step. The app itself lives elsewhere (Lovable) and is not part of this repository.
+The public website for CRINO. Plain static files, no build step. The app itself lives elsewhere and is not part of this repository.
 
 - `index.html` is the home page; its scrolling map sequence is `site/home.js`.
 - `analyst.html`, `who-it-serves.html`, `how-we-grade.html` and `about.html` are the inner pages.
